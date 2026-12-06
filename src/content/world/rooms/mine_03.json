@@ -1,0 +1,39 @@
+{
+  "id": "mine_03",
+  "region": "spindleMines",
+  "name": "Glowworm Gallery",
+  "music": "spindleMines",
+  "dark": true,
+  "background": "spindleMines",
+  "notes": "Dark room lit by crystals. Secret: the wall at the end of the upper-right ledge is fake and hides the Lantern Wick shrine.",
+  "tiles": [
+    "##############################",
+    "#.....................########",
+    "#.....................########",
+    "#.....................########",
+    "#.....................########",
+    "#.....................########",
+    "#...........................##",
+    "#...........................##",
+    "#.................############",
+    "#..............===...........#",
+    "#............................#",
+    "#............................#",
+    ".............===..............",
+    "..............................",
+    "..............................",
+    "##############################",
+    "##############################"
+  ],
+  "entities": [
+    {"id": "wall0", "type": "breakableWall", "x": 22, "y": 6, "w": 1, "h": 2, "secret": true, "cover": {"x": 23, "y": 6, "w": 5, "h": 2}},
+    {"id": "shrine0", "type": "abilityShrine", "x": 25, "y": 7, "ability": "lantern"},
+    {"id": "lore0", "type": "lore", "x": 27, "y": 7, "dialogue": "lore_lantern"},
+    {"id": "lamp0", "type": "lamp", "x": 6, "y": 10, "style": "crystal", "radius": 48},
+    {"id": "lamp1", "type": "lamp", "x": 16, "y": 5, "style": "crystal", "radius": 48},
+    {"id": "lamp2", "type": "lamp", "x": 10, "y": 14, "style": "crystal", "radius": 40},
+    {"id": "flier0", "type": "flier", "x": 10, "y": 6},
+    {"id": "crawler0", "type": "crawler", "x": 8, "y": 14},
+    {"id": "burrower0", "type": "burrower", "x": 20, "y": 14}
+  ]
+}

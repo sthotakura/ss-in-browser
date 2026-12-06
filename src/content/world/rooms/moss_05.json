@@ -1,0 +1,36 @@
+{
+  "id": "moss_05",
+  "region": "mossbriar",
+  "name": "Sunken Grove",
+  "music": "mossbriar",
+  "dark": false,
+  "background": "mossbriar",
+  "notes": "Wall Grip shrine. Practise on the chimney at the left: a spool fragment sits on top, and a fake wall up there hides a cache.",
+  "tiles": [
+    "##############################",
+    "#####........................#",
+    "#............................#",
+    "#............................#",
+    "#####...##...................#",
+    "#####...##...................#",
+    "#####...##...................#",
+    "#####...##...................#",
+    "#####...##...................#",
+    "#####...##...................#",
+    "#####...##...................#",
+    "#####...##...................#",
+    "..............................",
+    "..............................",
+    "..............................",
+    "##############################",
+    "##############################"
+  ],
+  "entities": [
+    {"id": "shrine0", "type": "abilityShrine", "x": 15, "y": 14, "ability": "wallGrip"},
+    {"id": "crawler0", "type": "crawler", "x": 22, "y": 14},
+    {"id": "hopper0", "type": "hopper", "x": 25, "y": 14},
+    {"id": "wall0", "type": "breakableWall", "x": 4, "y": 2, "w": 1, "h": 2, "secret": true, "cover": {"x": 1, "y": 2, "w": 3, "h": 2}},
+    {"id": "cache0", "type": "glimmerCache", "x": 2, "y": 3, "amount": 25},
+    {"id": "frag0", "type": "spoolFragment", "x": 9, "y": 3}
+  ]
+}

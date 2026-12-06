@@ -1,0 +1,143 @@
+/**
+ * ALL gameplay tuning numbers live here.
+ * Units: px, px/s, px/s², and integer simulation FRAMES (60 per second) for timers.
+ * Y axis points down; upward velocity is negative.
+ */
+export const FPS = 60;
+export const DT = 1 / FPS;
+
+export const PLAYER = {
+  WIDTH: 10,
+  HEIGHT: 22,
+  GRAVITY: 1800,
+  MAX_FALL_SPEED: 540,
+  RUN_SPEED: 150,
+  GROUND_ACCEL: 2000,
+  GROUND_DECEL: 2600,
+  AIR_ACCEL: 1400,
+  AIR_DECEL: 900,
+  TURN_INSTANT: true,
+  /** Upward speed at jump start. Measured full-hold apex ≈ 50 px (≈3.1 tiles). */
+  JUMP_VELOCITY: 400,
+  JUMP_CUT_MULT: 0.45,
+  APEX_GRAVITY_MULT: 0.6,
+  APEX_THRESHOLD: 60,
+  COYOTE_FRAMES: 6,
+  JUMP_BUFFER_FRAMES: 7,
+  ATTACK_BUFFER_FRAMES: 6,
+  DASH_SPEED: 320,
+  DASH_FRAMES: 10,
+  DASH_COOLDOWN_FRAMES: 24,
+  WALL_SLIDE_MAX: 80,
+  WALL_JUMP_VX: 190,
+  WALL_JUMP_VY: 380,
+  WALL_JUMP_LOCK_FRAMES: 8,
+  DOUBLE_JUMP_VELOCITY: 350,
+  THREAD_RANGE: 112,
+  THREAD_PULL_SPEED: 380,
+  THREAD_MAX_FRAMES: 40,
+  THREAD_RELEASE_UP: 160,
+  KNOCKBACK_VX: 160,
+  KNOCKBACK_VY: -200,
+  HURT_IFRAMES: 72,
+  HURT_STUN_FRAMES: 12,
+  HURT_HITSTOP: 0.08,
+  DROP_THROUGH_FRAMES: 12,
+  SAFE_GROUND_FRAMES: 10,
+  START_HEALTH: 5,
+  MAX_HEALTH_CAP: 9,
+  ENTER_FROM_BELOW_VY: -300,
+  WATER_SPEED_MULT: 0.6,
+  WATER_GRAVITY_MULT: 0.5,
+  WATER_JUMP_MULT: 0.7,
+  LOOK_HOLD_FRAMES: 30,
+  INTERACT_RANGE: 14,
+  /** Cap on how fast the player is pushed by contact so it cannot clip. */
+  MAX_SUBSTEP_PX: 8,
+} as const;
+
+export const ATTACK = {
+  STARTUP: 2,
+  ACTIVE: 6,
+  RECOVERY: 8,
+  COOLDOWN: 18,
+  SIDE_W: 30,
+  SIDE_H: 20,
+  VERT_W: 22,
+  VERT_H: 30,
+  DAMAGE: 1,
+  TEMPERED_DAMAGE: 2,
+  RECOIL_VX: 60,
+  POGO_VY: -360,
+  SHEAR_CHARGE_FRAMES: 36,
+  SHEAR_LUNGE_SPEED: 360,
+  SHEAR_LUNGE_FRAMES: 12,
+  SHEAR_DAMAGE: 3,
+  SHEAR_W: 34,
+  SHEAR_H: 22,
+  ENEMY_KNOCKBACK: 140,
+} as const;
+
+export const RESONANCE = {
+  MAX: 9,
+  PER_HIT: 1,
+  HEAL_COST: 3,
+  HEAL_FRAMES: 50,
+  HEAL_AMOUNT: 1,
+} as const;
+
+export const ECONOMY = {
+  GLIMMER_MAGNET_RANGE: 24,
+  GLIMMER_MAGNET_SPEED: 220,
+  SPOOL_FRAGMENTS_PER_HEALTH: 4,
+} as const;
+
+export const CAMERA = {
+  DEADZONE_W: 40,
+  DEADZONE_H: 30,
+  LOOKAHEAD: 48,
+  LOOKAHEAD_SPEED: 120,
+  FALL_LOOK_THRESHOLD: 300,
+  FALL_LOOK: 64,
+  FALL_LOOK_SPEED: 160,
+  LOOK_UPDOWN: 72,
+  LOOK_SPEED: 160,
+  SHAKE_HIT: 2,
+  SHAKE_HIT_FRAMES: 6,
+  SHAKE_SLAM: 5,
+  SHAKE_SLAM_FRAMES: 18,
+} as const;
+
+export const TRANSITION = {
+  FADE_FRAMES: 10,
+  HAZARD_FADE_FRAMES: 9,
+  DEATH_FADE_FRAMES: 40,
+} as const;
+
+export const ENEMY = {
+  HURT_FLASH_FRAMES: 4,
+  KNOCKBACK_FRAMES: 8,
+  VARIANT_HP_MULT: 1.5,
+  VARIANT_TELEGRAPH_MULT: 0.75,
+  MIN_TELEGRAPH: 16,
+  GRAVITY: 1500,
+} as const;
+
+export const PROPS = {
+  FALLING_ROCK_SHAKE: 30,
+  FALLING_ROCK_RESPAWN: 180,
+  CRUMBLE_DELAY: 25,
+  CRUMBLE_RESPAWN: 150,
+  BREAKABLE_HITS: 3,
+  SHRINE_CUTSCENE_FRAMES: 90,
+} as const;
+
+export const BOSS = {
+  MIN_TELEGRAPH: 20,
+  DEATH_SLOWMO_FRAMES: 60,
+} as const;
+
+export const ASSIST = {
+  DAMAGE_MULT: 0.5,
+  IFRAME_MULT: 1.5,
+} as const;
